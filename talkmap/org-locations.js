@@ -15,8 +15,8 @@ var addressPoints = [
     -118.2427676
   ],
   [
-    "Talk 1 on Relevant Topic in Your Field<br />UC San Francisco, Department of Testing; San Francisco, CA, USA",
-    37.7879363,
-    -122.4075201
+    "An Integral Comparison of Crystalline and de Rham Cohomology<br />Student Number Theory Seminar; UC Berkeley",
+    37.8754996,
+    -122.2390685
   ]
 ];
