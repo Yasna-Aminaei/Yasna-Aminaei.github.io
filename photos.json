@@ -1,0 +1,51 @@
+[
+  {
+    "src": "images/profile.png",
+    "alt": "Yasna's profile portrait",
+    "label": "01 / FOCUS",
+    "title": "Study desk",
+    "description": "Notes, questions, and one more draft."
+  },
+  {
+    "src": "images/bio-photo.jpg",
+    "alt": "Yasna's academic portrait",
+    "label": "02 / FIELD NOTES",
+    "title": "Field notes",
+    "description": "Making the invisible part of research visible."
+  },
+  {
+    "src": "images/bio-photo-2.jpg",
+    "alt": "Yasna's second academic portrait",
+    "label": "03 / ON CAMPUS",
+    "title": "On campus",
+    "description": "The walk between a question and an answer."
+  },
+  {
+    "src": "images/IMG_1957 (1).JPG",
+    "alt": "A photograph from Yasna's archive",
+    "label": "04 / READING",
+    "title": "Reading list",
+    "description": "Ideas worth keeping nearby."
+  },
+  {
+    "src": "images/editing-talk.png",
+    "alt": "Yasna presenting research",
+    "label": "05 / WORKSHOP",
+    "title": "Workshop day",
+    "description": "Better questions are usually shared."
+  },
+  {
+    "src": "images/500x300.png",
+    "alt": "Academic portfolio image",
+    "label": "06 / IN CONVERSATION",
+    "title": "In conversation",
+    "description": "Research becomes useful when it travels."
+  },
+  {
+    "src": "images/og-image.png",
+    "alt": "Yasna academic website preview image",
+    "label": "07 / BETWEEN IDEAS",
+    "title": "Between ideas",
+    "description": "Room for the next thought."
+  }
+]
