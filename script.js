@@ -42,7 +42,12 @@
   const referenceNav = document.querySelector('.reference-nav');
   if (referenceNav) {
     [['photos.html', 'Photos'], ['contact.html', 'Contact']].forEach(([href, label]) => {
-      if (!referenceNav.querySelector(`a[href="${href}"]`)) {
+      const alreadyPresent = [...referenceNav.querySelectorAll('a')].some(link => {
+        const linkHref = link.getAttribute('href') || '';
+        const linkLabel = (link.textContent || '').trim();
+        return linkLabel === label || linkHref === href || linkHref.endsWith(`/${href}`);
+      });
+      if (!alreadyPresent) {
         const link = document.createElement('a');
         link.href = href;
         link.textContent = label;
