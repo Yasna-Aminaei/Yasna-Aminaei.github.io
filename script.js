@@ -1,9 +1,17 @@
 (() => {
   const navigationEntry = performance.getEntriesByType?.('navigation')?.[0];
   const isRefresh = navigationEntry?.type === 'reload' || (!navigationEntry && performance.navigation?.type === 1);
-  const isHome = /(^|[\\/])index\.html$/.test(location.pathname) || /[\\/]$/.test(location.pathname);
+  const previewTarget = location.search.startsWith('?') ? location.search.slice(1) : '';
+  const previewPageMatch = previewTarget.match(/\/([^/?#]+\.html)(?:[?#]|$)/i);
+  const currentFile = previewPageMatch?.[1] || location.pathname.split('/').pop() || 'index.html';
+  const isHome = currentFile.toLowerCase() === 'index.html' || currentFile === '';
   if (isRefresh && !isHome) {
-    window.location.replace('index.html');
+    if (previewPageMatch) {
+      const homeTarget = previewTarget.replace(/\/[^/?#]+\.html(?=[?#]|$)/i, '/index.html');
+      window.location.replace(`${location.origin}/?${homeTarget}`);
+    } else {
+      window.location.replace('index.html');
+    }
     return;
   }
 
